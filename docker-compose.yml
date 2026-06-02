@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  web:
+    build: ./DockerVisitor
+    ports:
+      - "5000:8080"
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:alpine
